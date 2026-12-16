@@ -15,7 +15,7 @@ Lessons learned while building software with AI agents, kept for future projects
 
 - **Why:** what happened and what it cost.
 - **Apply:** when and how to use the rule.
-- **Source:** project, task, date.
+- **Source:** project, pull request (with its link when the project is public), date.
 - **Scope:** generic | <stack or tool it depends on>
 ```
 

@@ -30,6 +30,13 @@ Lessons learned while building software with AI agents, kept for future projects
 | [desktop-tauri.md](desktop-tauri.md) | Tauri, Rust back end, OS integration |
 | [testing.md](testing.md) | unit, component and end-to-end testing |
 
+## Use with Claude Code
+
+[skills/dev-lessons/SKILL.md](skills/dev-lessons/SKILL.md) is a skill that makes Claude Code read the matching topic before planning, reviewing or merging. It reads this repository from GitHub, so no clone is needed.
+
+- **In one project, on every computer:** copy the folder `skills/dev-lessons` to `.claude/skills/dev-lessons` in that project and commit it.
+- **In all your projects, on one computer:** copy it to `~/.claude/skills/dev-lessons`.
+
 ## License
 
 [MIT](LICENSE)

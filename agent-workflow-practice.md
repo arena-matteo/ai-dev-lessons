@@ -36,3 +36,10 @@ Lessons on working with a plan/approve/execute method: steps, evidence, owner ch
 - **Apply:** After a check, inspect git status; restore overwritten evidence from git (git checkout -- <file>) and record only the new evidence of the current step.
 - **Source:** Semola Code, m1-syntax-palettes CR-001, 2026-12-13.
 - **Scope:** agent-workflow method (wf)
+
+### Have every pull request reviewed by a fresh reader before the merge
+
+- **Why:** When the same agent writes the code and its tests, one wrong idea ends in both, and every check stays green. A fix that held a lock while waiting for a process passed its own tests and could freeze the app on close; a test that waited a fixed time passed locally and failed on a slow CI runner.
+- **Apply:** Make a review a fixed step of every plan: after the owner's check, before the final CI and the merge. Run it as a separate task whose only job is to find defects (for example Claude Code's /code-review), not as a last look by the author. Tell the owner about serious findings and fix them before the merge. It adds to tests and to the owner's check; it does not replace them.
+- **Source:** Semola Code, m1-terminal-backend CR-001 and CR-002, m1-terminal-panel CR-002, 2026-12-16.
+- **Scope:** generic
